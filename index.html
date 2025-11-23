@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bar La Esquinita | Huétor Tájar</title>
+  <meta name="description"
+    content="Bar La Esquinita en Huétor Tájar. Tapas caseras, raciones y el mejor ambiente. ¡Ven a probar nuestra gastronomía local!">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#" class="nav__logo">La Esquinita</a>
+      <div class="nav__menu" id="nav-menu">
+        <ul class="nav__list">
+          <li class="nav__item">
+            <a href="#home" class="nav__link active-link">Inicio</a>
+          </li>
+          <li class="nav__item">
+            <a href="#about" class="nav__link">Nosotros</a>
+          </li>
+          <li class="nav__item">
+            <a href="#menu" class="nav__link">La Carta</a>
+          </li>
+          <li class="nav__item">
+            <a href="#contact" class="nav__link">Contacto</a>
+          </li>
+        </ul>
+        <div class="nav__close" id="nav-close">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </div>
+      </div>
+      <div class="nav__toggle" id="nav-toggle">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+          stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </div>
+    </nav>
+  </header>
+
+  <main class="main">
+    <!-- HERO -->
+    <section class="home" id="home">
+      <div class="home__container container">
+        <div class="home__data">
+          <span class="home__subtitle">Bienvenido a Huétor Tájar</span>
+          <h1 class="home__title">Sabor Tradicional <br> en Cada Bocado</h1>
+          <p class="home__description">
+            Disfruta de las mejores tapas y raciones caseras en un ambiente acogedor.
+            La auténtica experiencia de bar de pueblo con un toque especial.
+          </p>
+          <a href="#menu" class="button">Ver Carta</a>
+        </div>
+      </div>
+      <div class="home__img-overlay"></div>
+      <img src="/images/hero.png" alt="Interior Bar La Esquinita" class="home__bg">
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about section" id="about">
+      <div class="about__container container grid">
+        <div class="about__data">
+          <span class="section__subtitle">Nuestra Historia</span>
+          <h2 class="section__title">Más que un bar, <br> un punto de encuentro</h2>
+          <p class="about__description">
+            Ubicados en el corazón de <b>Huétor Tájar</b>, en Bar La Esquinita llevamos años sirviendo a nuestros
+            vecinos y visitantes.
+            Nos enorgullece utilizar productos locales de la vega, ofreciendo una cocina honesta y llena de sabor.
+            Desde el desayuno hasta la cena, aquí encontrarás tu sitio.
+          </p>
+        </div>
+        <div class="about__img">
+          <!-- Using a crop of the hero or another generated image could work here, or just a placeholder if we run out. 
+                  Let's re-use the hero image but styled differently or maybe I should have generated one more. 
+                  For now, let's use the hero image again but focus on a detail if possible via CSS object-position, 
+                  or just use a generic placeholder if I didn't generate enough 'bar' images. 
+                  Actually, I'll use the hero image again for now. -->
+          <img src="/images/hero.png" alt="Bar La Esquinita Ambiente" class="about__img-one">
+        </div>
+      </div>
+    </section>
+
+    <!-- MENU -->
+    <section class="menu section" id="menu">
+      <span class="section__subtitle">Nuestras Especialidades</span>
+      <h2 class="section__title">La Carta</h2>
+
+      <div class="menu__container container grid">
+        <!-- Item 1 -->
+        <article class="menu__card">
+          <img src="/images/jamon.png" alt="Jamón Ibérico" class="menu__img">
+          <div class="menu__data">
+            <h3 class="menu__title">Jamón Ibérico</h3>
+            <span class="menu__price">12.00€</span>
+            <p class="menu__description">Cortado a cuchillo, servido con picos artesanos.</p>
+          </div>
+        </article>
+
+        <!-- Item 2 -->
+        <article class="menu__card">
+          <img src="/images/croquetas.png" alt="Croquetas Caseras" class="menu__img">
+          <div class="menu__data">
+            <h3 class="menu__title">Croquetas Caseras</h3>
+            <span class="menu__price">8.50€</span>
+            <p class="menu__description">De jamón o boletus, cremosas por dentro y crujientes por fuera.</p>
+          </div>
+        </article>
+
+        <!-- Item 3 -->
+        <article class="menu__card">
+          <img src="/images/flamenquin.png" alt="Flamenquín" class="menu__img">
+          <div class="menu__data">
+            <h3 class="menu__title">Flamenquín Casero</h3>
+            <span class="menu__price">9.00€</span>
+            <p class="menu__description">Lomo de cerdo enrollado con jamón y queso, empanado y frito.</p>
+          </div>
+        </article>
+
+        <!-- Item 4 -->
+        <article class="menu__card">
+          <img src="/images/ensaladilla.png" alt="Ensaladilla Rusa" class="menu__img">
+          <div class="menu__data">
+            <h3 class="menu__title">Ensaladilla Rusa</h3>
+            <span class="menu__price">6.50€</span>
+            <p class="menu__description">Nuestra receta clásica con atún, huevo y mayonesa suave.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact section" id="contact">
+      <div class="contact__container container grid">
+        <div class="contact__content">
+          <span class="section__subtitle">Ven a vernos</span>
+          <h2 class="section__title">Contacto</h2>
+
+          <div class="contact__info">
+            <div class="contact__card">
+              <h3 class="contact__card-title">Dirección</h3>
+              <p class="contact__card-data">C. Ancha, 12 <br> 18360 Huétor Tájar, Granada</p>
+            </div>
+            <div class="contact__card">
+              <h3 class="contact__card-title">Horario</h3>
+              <p class="contact__card-data">Mar - Dom: 08:00 - 23:00 <br> Lunes: Cerrado</p>
+            </div>
+            <div class="contact__card">
+              <h3 class="contact__card-title">Teléfono</h3>
+              <p class="contact__card-data">+34 958 123 456</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact__form-container">
+          <form action="" class="contact__form">
+            <div class="contact__form-group">
+              <label for="name" class="contact__label">Nombre</label>
+              <input type="text" id="name" class="contact__input" placeholder="Tu nombre">
+            </div>
+            <div class="contact__form-group">
+              <label for="email" class="contact__label">Email</label>
+              <input type="email" id="email" class="contact__input" placeholder="Tu email">
+            </div>
+            <div class="contact__form-group">
+              <label for="message" class="contact__label">Mensaje</label>
+              <textarea id="message" cols="30" rows="10" class="contact__input"
+                placeholder="¿Quieres reservar o tienes alguna duda?"></textarea>
+            </div>
+            <button class="button">Enviar Mensaje</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__container container">
+      <h1 class="footer__title">La Esquinita</h1>
+      <ul class="footer__list">
+        <li><a href="#about" class="footer__link">Nosotros</a></li>
+        <li><a href="#menu" class="footer__link">Carta</a></li>
+        <li><a href="#contact" class="footer__link">Contacto</a></li>
+      </ul>
+      <span class="footer__copy">&#169; 2025 Bar La Esquinita. Todos los derechos reservados. <br> Desarrollado por
+        Miguel Jesús Arias Cañete</span>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>
