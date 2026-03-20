@@ -1,5 +1,22 @@
 import './style.css'
 
+/* CONTACT FORM */
+const contactForm = document.getElementById('contact-form')
+
+if (contactForm) {
+  contactForm.addEventListener('submit', (e) => {
+    e.preventDefault()
+    
+    const formData = new FormData(contactForm)
+    const data = Object.fromEntries(formData)
+    
+    // Aquí iría la lógica para enviar el formulario (backend, email service, etc.)
+    // Por ahora mostramos una alerta de éxito
+    alert(`¡Gracias ${data.name}! Tu mensaje ha sido enviado. Nos pondremos en contacto contigo pronto.`)
+    contactForm.reset()
+  })
+}
+
 /* MENU SHOW Y HIDDEN */
 const navMenu = document.getElementById('nav-menu'),
   navToggle = document.getElementById('nav-toggle'),
@@ -58,3 +75,26 @@ sections.forEach(section => {
   section.classList.add('reveal-section');
   observer.observe(section);
 });
+
+/* ACTIVE LINK ON SCROLL */
+const sectionsNav = document.querySelectorAll('section[id]');
+
+function scrollActive() {
+  const scrollY = window.pageYOffset;
+
+  sectionsNav.forEach(current => {
+    const sectionHeight = current.offsetHeight;
+    const sectionTop = current.offsetTop - 100;
+    const sectionId = current.getAttribute('id');
+    const navLink = document.querySelector('.nav__menu a[href*=' + sectionId + ']');
+
+    if (navLink) {
+      if (scrollY > sectionTop && scrollY <= sectionTop + sectionHeight) {
+        navLink.classList.add('active-link');
+      } else {
+        navLink.classList.remove('active-link');
+      }
+    }
+  });
+}
+window.addEventListener('scroll', scrollActive);

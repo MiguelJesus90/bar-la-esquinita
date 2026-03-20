@@ -167,21 +167,21 @@
         </div>
 
         <div class="contact__form-container">
-          <form action="" class="contact__form">
+          <form id="contact-form" class="contact__form">
             <div class="contact__form-group">
               <label for="name" class="contact__label">Nombre</label>
-              <input type="text" id="name" class="contact__input" placeholder="Tu nombre">
+              <input type="text" id="name" name="name" class="contact__input" placeholder="Tu nombre" required minlength="2">
             </div>
             <div class="contact__form-group">
               <label for="email" class="contact__label">Email</label>
-              <input type="email" id="email" class="contact__input" placeholder="Tu email">
+              <input type="email" id="email" name="email" class="contact__input" placeholder="Tu email" required>
             </div>
             <div class="contact__form-group">
               <label for="message" class="contact__label">Mensaje</label>
-              <textarea id="message" cols="30" rows="10" class="contact__input"
-                placeholder="¿Quieres reservar o tienes alguna duda?"></textarea>
+              <textarea id="message" name="message" cols="30" rows="10" class="contact__input"
+                placeholder="¿Quieres reservar o tienes alguna duda?" required minlength="10"></textarea>
             </div>
-            <button class="button">Enviar Mensaje</button>
+            <button type="submit" class="button">Enviar Mensaje</button>
           </form>
         </div>
       </div>
@@ -196,7 +196,7 @@
         <li><a href="#menu" class="footer__link">Carta</a></li>
         <li><a href="#contact" class="footer__link">Contacto</a></li>
       </ul>
-      <span class="footer__copy">&#169; 2025 Bar La Esquinita. Todos los derechos reservados. <br> Desarrollado por
+      <span class="footer__copy">&#169; 2026 Bar La Esquinita. Todos los derechos reservados. <br> Desarrollado por
         Miguel Jesús Arias Cañete</span>
     </div>
   </footer>
